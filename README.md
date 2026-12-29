@@ -2,6 +2,8 @@
 
 Full-Stack Engineer based in Jeddah, Saudi Arabia, with 6+ years of experience building web applications with React, Next.js and TypeScript on the frontend and Node.js, NestJS and PostgreSQL on the backend. Currently a Full-Stack Software Engineer at Satr.
 
+**Portfolio:** [dev-muhammad-adel.github.io](https://dev-muhammad-adel.github.io) shows my projects with screenshots and what I built in each one.
+
 ## What I work with
 
 - **Frontend:** React, Next.js (SSR and SSG), TypeScript, Tailwind CSS, Ant Design, Redux, Zustand, TanStack Query
@@ -17,5 +19,6 @@ Full-Stack Engineer based in Jeddah, Saudi Arabia, with 6+ years of experience b
 
 ## Contact
 
+- Portfolio: [dev-muhammad-adel.github.io](https://dev-muhammad-adel.github.io)
 - LinkedIn: [linkedin.com/in/dev-muhammad-adel](https://linkedin.com/in/dev-muhammad-adel)
 - Email: muhammed.hussien2030@gmail.com
